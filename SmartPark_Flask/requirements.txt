@@ -1,0 +1,8 @@
+Flask
+Flask-SQLAlchemy
+opencv-python
+numpy
+cvzone
+razorpay
+twilio
+qrcode[pil]

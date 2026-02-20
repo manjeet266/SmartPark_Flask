@@ -1,0 +1,11 @@
+venv/
+venv_new/
+__pycache__/
+*.pyc
+smartpark.db
+instance/
+.env
+.pytest_cache/
+.vscode/
+.idea/
+*.log
