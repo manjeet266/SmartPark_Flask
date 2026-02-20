@@ -1,9 +1,3 @@
-python-3.10.13
-Flask
-Flask-SQLAlchemy
-opencv-python
-numpy
-cvzone
-razorpay
-twilio
-qrcode[pil]
+Flask==2.3.3
+gunicorn==21.2.0
+flask-cors==4.0.0
