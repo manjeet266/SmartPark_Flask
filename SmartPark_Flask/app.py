@@ -11,6 +11,15 @@ from flask import Flask, render_template, request, Response, jsonify, redirect, 
 from werkzeug.utils import secure_filename
 from sqlalchemy import func
 
+app = Flask(__name__)
+
+@app.route("/")
+def home():
+    return "SmartPark is Running 🚗"
+
+if __name__ == "__main__":
+    app.run()
+
 # 1. Setup App & Config
 from config import Config
 from database.models import db, User, ParkingLot, Slot, Booking, Review
